@@ -33,17 +33,17 @@ hive> create table default.emp_table(emp_id string, first_name string, last_name
 
 After Output1, you should be able to see:
 
-hive> select * from emp_table;
-
->EMP-ID	FIRST-NAME	LASTNAME	JOB-TITLE	MGR-EMP-I
->12301	Johnny	Begood	Programmer	12306
->12302	Ainta	Listening	Programmer	12306
->12303	Neva	Mind	Architect	12306
->12304	Joseph	Blow	Tester	12308
->12305	Sallie	Mae	Programmer	12306
->12306	Bilbo	Baggins	Development Manager	12307
->12307	Nuther	One	Director	11111
->12308	Yeta	Notherone	Testing Manager	12307
->12309	Evenmore	Dumbnames	Senior Architect	12307
->12310	Last	Sillyname	Senior Tester	12308
->Time taken: 1.176 seconds, Fetched: 11 row(s)
+    hive> select * from emp_table;
+    OK
+    EMP-ID	FIRST-NAME	LASTNAME	JOB-TITLE	MGR-EMP-I
+    12301	Johnny	Begood	Programmer	12306
+    12302	Ainta	Listening	Programmer	12306
+    12303	Neva	Mind	Architect	12306
+    12304	Joseph	Blow	Tester	12308
+    12305	Sallie	Mae	Programmer	12306
+    12306	Bilbo	Baggins	Development Manager	12307
+    12307	Nuther	One	Director	11111
+    12308	Yeta	Notherone	Testing Manager	12307
+    12309	Evenmore	Dumbnames	Senior Architect	12307
+    12310	Last	Sillyname	Senior Tester	12308
+    Time taken: 1.176 seconds, Fetched: 11 row(s)
