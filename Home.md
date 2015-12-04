@@ -6,7 +6,9 @@ Same sample data is used.
 Pig Script:
 
 >REGISTER piggybank.jar;
+
 >register /usr/hdp/2.3.0.0-2557/hive-hcatalog/share/hcatalog/hive-hcatalog-core.jar;
+
 >register /usr/hdp/2.3.0.0-2557/hive-hcatalog/share/hcatalog/hive-hcatalog-pig-adapter.jar;
 
 >//loading in raw data
