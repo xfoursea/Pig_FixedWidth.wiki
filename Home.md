@@ -23,8 +23,10 @@ STORE emp INTO 'emp_table' USING org.apache.hive.hcatalog.pig.HCatStorer();
 store emp into '/user/root/emps-str' USING org.apache.pig.piggybank.storage.FixedWidthStorer('1-10, 11-30, 31-50, 51-70, 71-79','NO_HEADER');
 `
 
-Note that default.emp_table should be created beforehand:
+Notes
+1. default.emp_table should be created beforehand:
 hive> create table default.emp_table(emp_id string, first_name string, last_name string, job_title string, mgr_emp_id string);
+2. FixedWidthStorer, the last column must have a defined end though; "71-" will cause misleading "java heap space" error--- even you increase map reduce heap size, it causes map reduce job hanging.
 
 After Output1, you should be able to see:
 
@@ -42,4 +44,3 @@ EMP-ID	FIRST-NAME	LASTNAME	JOB-TITLE	MGR-EMP-I
 12309	Evenmore	Dumbnames	Senior Architect	12307
 12310	Last	Sillyname	Senior Tester	12308
 Time taken: 1.176 seconds, Fetched: 11 row(s)
-
