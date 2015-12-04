@@ -28,7 +28,7 @@ Notes:
 
 1. default.emp_table should be created beforehand:
 
-hive> create table default.emp_table(emp_id string, first_name string, last_name string, job_title string, mgr_emp_id string);
+    hive> create table default.emp_table(emp_id string, first_name string, last_name string, job_title string, mgr_emp_id string);
 
 2. FixedWidthStorer, the last column must have a defined end though; "71-" will cause misleading "java heap space" error--- even you increase map reduce heap size, it causes map reduce job hanging.
 
